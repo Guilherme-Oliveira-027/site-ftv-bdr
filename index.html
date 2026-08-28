@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Liga de Futevôlei - BDR</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Liga de Futevôlei - BDR</h1>
+    <p>Jogadores: Devon, Binho, Mateus, Magrão, Haunyr, Gean, Alef, Fransérgio</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Registrar partida</h2>
+      <form id="matchForm">
+        <label>Vencedor
+          <select id="winnerSelect"></select>
+        </label>
+        <label>Data
+          <input type="date" id="matchDate" required />
+        </label>
+        <label>Pontos por vitória ranqueada
+          <input type="number" id="pointsPerWin" value="3" min="1" />
+        </label>
+        <div class="actions">
+          <button type="submit">Registrar partida</button>
+          <button type="button" id="clearBtn">Limpar partidas</button>
+        </div>
+      </form>
+      <p class="muted">Apenas partidas em <strong>segunda-feira</strong> e <strong>sexta-feira</strong> somam pontos.</p>
+    </section>
+
+    <section class="card">
+      <h2>Ranking</h2>
+      <table id="rankingTable">
+        <thead>
+          <tr><th>Jogador</th><th>Vitórias</th><th>Vitórias ranqueadas</th><th>Pontos</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Partidas registradas</h2>
+      <ul id="matchesList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Abre o arquivo <strong>index.html</strong> no navegador ou rode um servidor local.</p>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
